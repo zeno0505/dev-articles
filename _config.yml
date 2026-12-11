@@ -15,6 +15,6 @@ feed:
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
-exclude: [README.md]
+exclude: [README.md, .review]
 # 홈 목록 요약: front matter `description`이 있으면 그것을, 없으면 본문 첫 문단(빈 줄 전까지)을 쓴다.
 excerpt_separator: "\n\n"
