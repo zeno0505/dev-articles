@@ -1,0 +1,39 @@
+# 발행 글 재고(발행 뒤 다시 검토해 고친 일) 기록. 글 수정 PR과 함께 갱신한다.
+# 글 파일 이름(확장자 제외)별로 {status, review_count, last_reviewed, pr}을 둔다. 최신 글이 위로 온다.
+# status: published | hidden(published: false) | archived
+# review_count: 내용 보강·사실 정정·공개 상태 결정을 한 번으로 센다. 하루 안에 이어진 수정은 한 번으로 묶는다.
+#   오타·깨진 링크·외부 문서 버전 정정·형식 일괄 소급 같은 단순 정정은 세지 않는다.
+# 한 글당 재고는 최대 2회. 3회째가 필요하면 내리거나 후속 새 글로 쓴다. 3 이상은 이 기준을 정하기 전 이력이다.
+# last_reviewed: 마지막 재고 일자, pr: 마지막 재고 PR 번호(PR 없이 결정만 한 경우 null). 이력이 없으면 둘 다 null.
+# 공개 저장소에 보이므로 사유·내부 수치는 적지 않는다.
+2026-12-12-service-ai-open-io: {status: published, review_count: 1, last_reviewed: 2026-12-12, pr: 93}
+2026-11-21-migration-automation-team-while-paying-down-cost-debt: {status: published, review_count: 1, last_reviewed: 2026-11-21, pr: 66}
+2026-11-20-test-platform-to-reduce-qa-load: {status: published, review_count: 1, last_reviewed: 2026-11-22, pr: 84}
+2026-11-20-run-known-but-unstaffed-checks-on-separate-usage: {status: published, review_count: 0, last_reviewed: null, pr: null}
+2026-11-20-partial-deploy-by-path-in-nuxt4-monorepo: {status: published, review_count: 1, last_reviewed: 2026-11-24, pr: 91}
+2026-11-20-mount-hidden-ui-on-interaction: {status: published, review_count: 0, last_reviewed: null, pr: null}
+2026-11-20-failed-agent-harness-dailyagent-retrospective: {status: published, review_count: 0, last_reviewed: null, pr: null}
+2026-11-19-slow-polling-by-touch-flag: {status: hidden, review_count: 1, last_reviewed: 2026-11-24, pr: 90}
+2026-11-18-turn-off-analytics-at-collection: {status: hidden, review_count: 1, last_reviewed: 2026-11-24, pr: 90}
+2026-11-18-be-an-orchestrator-not-a-proxy: {status: published, review_count: 1, last_reviewed: 2026-11-24, pr: null}
+2026-11-18-api-spec-in-the-browser: {status: published, review_count: 1, last_reviewed: 2026-11-19, pr: 38}
+2026-11-17-ssr-apis-by-session-and-screen: {status: hidden, review_count: 1, last_reviewed: 2026-11-24, pr: 90}
+2026-11-16-pin-examples-and-filter: {status: published, review_count: 2, last_reviewed: 2026-11-24, pr: null}
+2026-11-13-remeasure-discarded-optimization: {status: hidden, review_count: 2, last_reviewed: 2026-11-24, pr: 90}
+2026-11-10-close-with-record: {status: published, review_count: 2, last_reviewed: 2026-11-20, pr: 52}
+2026-11-05-prework-when-to-connect: {status: hidden, review_count: 3, last_reviewed: 2026-11-24, pr: 90}
+2026-11-04-mute-by-cause: {status: hidden, review_count: 3, last_reviewed: 2026-11-24, pr: 90}
+2026-11-03-handoff-reads-differently: {status: hidden, review_count: 1, last_reviewed: 2026-11-15, pr: 17}
+2026-11-02-quiet-signal-check-where: {status: hidden, review_count: 1, last_reviewed: 2026-11-15, pr: 17}
+2026-10-29-split-where-it-sticks: {status: hidden, review_count: 1, last_reviewed: 2026-11-15, pr: 17}
+2026-10-27-fixed-or-changeable: {status: hidden, review_count: 2, last_reviewed: 2026-11-21, pr: 70}
+2026-10-26-name-the-boundaries: {status: hidden, review_count: 1, last_reviewed: 2026-11-15, pr: 17}
+2026-10-23-save-attention-keep-state: {status: hidden, review_count: 1, last_reviewed: 2026-11-15, pr: 17}
+2026-10-22-say-it-when-stuck: {status: hidden, review_count: 1, last_reviewed: 2026-11-15, pr: 17}
+2026-10-21-know-the-cost-first: {status: hidden, review_count: 1, last_reviewed: 2026-11-15, pr: 17}
+2026-10-20-reference-and-weight: {status: published, review_count: 2, last_reviewed: 2026-11-21, pr: 79}
+2026-10-19-context-and-rules-remain: {status: hidden, review_count: 1, last_reviewed: 2026-11-15, pr: 17}
+2026-10-12-decide-criteria-before-observing: {status: hidden, review_count: 1, last_reviewed: 2026-11-15, pr: 17}
+2026-10-10-structure-earns-trust: {status: hidden, review_count: 1, last_reviewed: 2026-11-15, pr: 17}
+2026-10-08-draw-the-boundary-first: {status: hidden, review_count: 1, last_reviewed: 2026-11-15, pr: 17}
+2026-10-07-guardrails-are-not-quality: {status: hidden, review_count: 1, last_reviewed: 2026-11-15, pr: 17}
