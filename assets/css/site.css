@@ -87,6 +87,9 @@ pre{ background:var(--code-bg); color:var(--code-fg); border:1px solid var(--lin
   .highlight .s,.highlight .s1,.highlight .s2{ color:#a5d6ff; }
   .highlight .nf,.highlight .nx{ color:#d2a8ff; }
 }
+.origin-tag{white-space:nowrap}
+.origin-note{color:var(--muted);font-size:.875rem;line-height:1.6;margin:40px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.origin-note + .post-nav{margin-top:40px;border-top:0;padding-top:0}
 .post-nav{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:56px; padding-top:20px; border-top:1px solid var(--line); }
 .post-nav a{ text-decoration:none; color:var(--fg); font-size:.95rem; line-height:1.5; }
 .post-nav a span{ display:block; color:var(--muted); font-size:.8rem; margin-bottom:2px; }

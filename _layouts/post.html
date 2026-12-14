@@ -25,10 +25,11 @@ layout: default
 {% endfor %}
 <article class="post">
   <header class="post-header">
-    <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time>{% if current_cat %} · <a href="{{ list_url | relative_url }}">{{ current_cat }}</a>{% endif %}</p>
+    <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time>{% if current_cat %} · <a href="{{ list_url | relative_url }}">{{ current_cat }}</a>{% endif %}{% if page.origin == "agent-collected" %} <span class="origin-tag">· 에이전트 수집 기록 기반</span>{% elsif page.origin == "experience" %} <span class="origin-tag">· 직접 경험</span>{% endif %}</p>
     <h1 class="post-title">{{ page.title }}</h1>
   </header>
   <div class="post-body">{{ content }}</div>
+  {% if page.origin == "agent-collected" %}<p class="origin-note">이 글은 에이전트가 자동으로 모은 작업 기록을 바탕으로 합니다.</p>{% elsif page.origin == "experience" %}<p class="origin-note">이 글은 제가 직접 겪고 판단한 일을 바탕으로 합니다.</p>{% endif %}
   <nav class="post-nav" aria-label="이전·다음 글">
     {% if prev_post %}<a class="prev" href="{{ prev_post.url | relative_url }}"><span>이전 글</span>{{ prev_post.title }}</a>{% else %}<span></span>{% endif %}
     {% if next_post %}<a class="next" href="{{ next_post.url | relative_url }}"><span>다음 글</span>{{ next_post.title }}</a>{% endif %}

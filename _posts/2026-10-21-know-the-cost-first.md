@@ -3,6 +3,7 @@ title: "늘리기 전에, 묻기 전에, 다시 쓰기 전에 비용부터 보�
 date: 2026-10-21
 published: false
 categories: [일일 회고]
+origin: agent-collected
 ---
 
 병렬을 늘릴지, 먼저 물어볼지, 다시 만들지를 오늘 세 번 정했습니다. 세 번 모두 그 일 한 번에 드는 **비용을 알고 나서야**{: .key} 답이 나왔습니다.

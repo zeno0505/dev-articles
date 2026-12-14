@@ -3,6 +3,7 @@ title: "급한 쪽부터 자르고 고칠 자리는 가리키고 원문은 그�
 date: 2026-10-29
 published: false
 categories: [일일 회고]
+origin: agent-collected
 ---
 
 오늘 한 일 세 가지는 모두 한 덩어리를 **어디서 나누느냐의 문제**{: .key}였습니다. 나눌 자리를 정하고 나니 기다리거나 지치는 일이 줄었습니다.

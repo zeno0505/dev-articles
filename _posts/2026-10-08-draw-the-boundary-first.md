@@ -3,6 +3,7 @@ title: "확장하기 전에 경계부터 긋기"
 date: 2026-10-08
 published: false
 categories: [일일 회고]
+origin: agent-collected
 ---
 
 오늘 돌아본 일 네 가지는 결국 같은 질문이었습니다. 무엇을 더 붙일지보다, 어디까지가 누구 몫인지를 먼저 정했는가.
