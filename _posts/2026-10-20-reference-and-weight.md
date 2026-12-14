@@ -2,6 +2,7 @@
 title: "SSR 응답을 호출 수와 인라인 CSS로 나눠 재고 렌더링 줄이기"
 date: 2026-10-20
 categories: [일일 회고]
+origin: agent-collected
 description: "SSR 시점 API 호출을 줄여도 응답 크기는 거의 같았습니다. 응답의 85~90%가 인라인 CSS였고, 본문 렌더링을 브라우저로 넘겨 응답을 18~21% 줄였습니다."
 ---
 

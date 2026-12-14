@@ -3,6 +3,7 @@ title: "막히면 말하고, 대신 얻은 증거는 좁혀 인정하기"
 date: 2026-10-22
 published: false
 categories: [일일 회고]
+origin: agent-collected
 ---
 
 일이 막혔을 때 가장 먼저 할 일은 무엇이 확인됐고 **무엇이 비었는지**{: .key}를 그대로 넘기는 거라고 봅니다. 사람에게든 기록에든 마찬가지입니다.

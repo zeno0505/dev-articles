@@ -3,6 +3,7 @@ title: "정상으로 보이는 경우까지 적고 굴릴 수 있는 데서 끊�
 date: 2026-10-26
 published: false
 categories: [일일 회고]
+origin: agent-collected
 ---
 
 괜찮아 보이는 범위와 **사람에게 넘길 지점**{: .key}은 일이 터지기 전에 그어 둬야 한다고 봅니다. 오늘 겪은 두 가지 일이 그 이유를 보여 줬습니다.

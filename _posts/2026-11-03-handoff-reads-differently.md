@@ -3,6 +3,7 @@ title: "건넨 것을 받는 쪽 환경에서 다시 읽어 보기"
 date: 2026-11-03
 published: false
 categories: [일일 회고]
+origin: agent-collected
 ---
 
 에이전트에게 링크 하나, 명령 하나를 건넸을 때 그게 **받는 쪽**{: .key}에서도 제가 본 그대로 열릴까요? 이번에는 그렇지 않은 일이 여러 번 있었습니다.
