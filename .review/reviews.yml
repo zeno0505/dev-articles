@@ -6,6 +6,7 @@
 # 한 글당 재고는 최대 2회. 3회째가 필요하면 내리거나 후속 새 글로 쓴다. 3 이상은 이 기준을 정하기 전 이력이다.
 # last_reviewed: 마지막 재고 일자, pr: 마지막 재고 PR 번호(PR 없이 결정만 한 경우 null). 이력이 없으면 둘 다 null.
 # 공개 저장소에 보이므로 사유·내부 수치는 적지 않는다.
+2026-12-18-open-io-boundaries: {status: published, review_count: 0, last_reviewed: null, pr: null}
 2026-12-12-service-ai-open-io: {status: published, review_count: 1, last_reviewed: 2026-12-12, pr: 93}
 2026-11-21-migration-automation-team-while-paying-down-cost-debt: {status: published, review_count: 1, last_reviewed: 2026-11-21, pr: 66}
 2026-11-20-test-platform-to-reduce-qa-load: {status: published, review_count: 1, last_reviewed: 2026-11-22, pr: 84}
